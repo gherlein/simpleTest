@@ -265,3 +265,8 @@ This library is licensed under the MIT-0 License. See the LICENSE file.
 Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
 SPDX-License-Identifier: MIT-0
 
+## Write-ups
+
+I wrote about this on my blog:
+
+- [My First Amazon Blog... ML/AI Chatbot over the Phone!](https://blog.herlein.com/post/amazon-blog/)
